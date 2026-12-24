@@ -9,7 +9,8 @@ listing:
   filter-ui: false
   categories: true
   feed: true
-  fields: [date, title, description, categories]
+  fields: [image, date, title, description, categories]
+  image-align: left
 page-layout: full
 search: false
 toc: false

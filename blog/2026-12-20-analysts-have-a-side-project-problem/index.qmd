@@ -4,7 +4,7 @@ description: "Data analysis rarely leaves you with something to tinker with. So 
 date: 2026-12-20
 image: cover.png
 image-alt: "A grid of black robots on an amber field, all looking at one white star with a dashed outline."
-categories: [data, simulation]
+categories: [Data, Simulation]
 ---
 
 *The first post in a series about simulation, the data it leaves behind, and what that data can honestly tell you.*

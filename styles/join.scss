@@ -260,3 +260,20 @@ div.quarto-post .listing-categories .listing-category, .quarto-grid-item .listin
   .nav-footer > div { min-height: 0 !important; height: auto; }
 }
 .quarto-title-block .description { margin-bottom: 24px; }
+
+// Blog page: cover on the left, date, title, tags and description on the right
+.quarto-listing-default div.quarto-post.image-left {
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-rows: auto 1fr; gap: 0 32px; padding: 32px 0;
+  .thumbnail { grid-area: 1 / 1 / 3 / 2; width: auto; max-width: none; margin: 0; padding: 0; overflow: hidden; aspect-ratio: 16 / 9; }
+  .thumbnail a { display: block; height: 100%; }
+  .thumbnail-image { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; margin: 0; transition: scale .4s; }
+  .thumbnail:hover .thumbnail-image { scale: 1.03; }
+  .metadata { grid-area: 1 / 2; margin: 0 0 8px; text-align: left; font-weight: 500; }
+  .body { grid-area: 2 / 2; min-width: 0; }
+  .listing-title { margin: 0 0 12px; line-height: 1.25; }
+  .listing-categories { margin: 0 0 12px; }
+  .listing-description p { margin: 0; line-height: 1.5; color: var(--j-soft); font-weight: 400; }
+}
+@media (max-width: 767.98px) {
+  .quarto-listing-default div.quarto-post.image-left { display: flex; flex-direction: column; .thumbnail { order: 1; width: 100%; margin-bottom: 16px; } .metadata { order: 2; } .body { order: 3; } }
+}
