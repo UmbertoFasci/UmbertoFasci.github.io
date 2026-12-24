@@ -2,6 +2,7 @@
 title: "[Project title]"
 description: "[One sentence on the problem and the result. Shows on the project card.]"
 date: 2026-10-19
+draft: true   # template project: copy this folder to start a new one, then delete this line
 image: cover.png
 categories: [forecasting, python]
 # links shown as buttons at the top of the page; delete any you don't need

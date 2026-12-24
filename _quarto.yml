@@ -32,8 +32,9 @@ website:
     left:
       - text: "Home"
         href: index.qmd
-      - text: "Projects"
-        href: projects/index.qmd
+      # Hidden until there is a project to show. See "Bring back Projects" in the README.
+      # - text: "Projects"
+      #   href: projects/index.qmd
       - text: "Blog"
         href: blog/index.qmd
       - text: "The Author"

@@ -1,5 +1,6 @@
 ---
 title: Projects
+draft: true   # hidden for now; delete this line to bring the page back
 description: Main projects, each with the problem, the approach and what came of it.
 listing:
   contents: "*/index.qmd"

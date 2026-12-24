@@ -12,6 +12,12 @@ Preview it with `quarto preview`.
 
 The reading time, header, "On this page" list and share links are added for you.
 
+## Bring back Projects
+
+1. Copy `projects/example-project/` to a new folder, fill it in, and delete its `draft: true` line.
+2. Delete the `draft: true` line in `projects/index.qmd`.
+3. In `_quarto.yml`, remove the `#` in front of the two "Projects" lines.
+
 ## Add a character
 
 Put an empty div where you want it, with a blank line above and below:
