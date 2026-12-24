@@ -1,4 +1,4 @@
-// The Join: animations and small page behaviours.
+// Animations and small page behaviours.
 //
 // Put a character in any page or post with an empty div:
 //   ::: {data-tj="flight"}      the bot flies across to its star

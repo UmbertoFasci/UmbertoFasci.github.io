@@ -1,5 +1,5 @@
 ---
-pagetitle: "The Join: where data meets the work"
+pagetitle: "Umberto Fasci"
 description: "Case studies and tutorials on the practice of data work, in industry and civic settings, and where AI fits in."
 page-layout: custom
 search: false
@@ -15,9 +15,10 @@ listing:
 <section class="j-band">
   <div class="j-wrap j-hero">
     <div class="j-hero-text">
-      <svg class="j-mark" viewBox="6 12 48 36" aria-hidden="true"><path d="M30 18.18A14 14 0 0 1 30 41.82A14 14 0 0 1 30 18.18Z" fill="var(--j-amber)"/><g fill="none" stroke="var(--j-body)" stroke-width="3"><circle cx="22.5" cy="30" r="14"/><circle cx="37.5" cy="30" r="14"/></g></svg>
-      <h1>Where data meets the work</h1>
+      <h1 class="j-name">Umberto Fasci</h1>
+      <p class="j-tagline">Where data meets the work</p>
       <p>Case studies and tutorials on the practice of data work, in industry and civic settings, and where AI fits in.</p>
+      <span class="j-tag">Data science</span> <span class="j-tag">Data analytics</span> <span class="j-tag">Civic work</span>
     </div>
     <div class="j-side j-side-swarm" data-tj="swarm"></div>
   </div>

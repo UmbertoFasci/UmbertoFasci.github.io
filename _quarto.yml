@@ -11,12 +11,12 @@ project:
 lang: en
 
 website:
-  title: "The Join"
+  title: "Umberto Fasci"
   description: "Case studies and tutorials on the practice of data work, in industry and civic settings, and where AI fits in."
   site-url: https://umbertofasci.net
-  favicon: logo/the-join-icon.svg
+  favicon: logo/favicon.svg
   open-graph:
-    image: logo/the-join-social-card.png
+    image: logo/social-card-1200x630.png
   twitter-card: true
   back-to-top-navigation: true
   search:
@@ -25,15 +25,17 @@ website:
 
   navbar:
     logo:
-      light: logo/the-join-logo-light.svg
-      dark: logo/the-join-logo-dark.svg
-    logo-alt: "The Join, home"
+      light: logo/umberto-fasci-lockup.svg
+      dark: logo/umberto-fasci-lockup-dark.svg
+    logo-alt: "Umberto Fasci, home"
     title: false
     left:
       - text: "Home"
         href: index.qmd
       - text: "Projects"
         href: projects/index.qmd
+      - text: "Blog"
+        href: blog/index.qmd
       - text: "The Author"
         href: author.qmd
       - text: "About"
@@ -45,8 +47,6 @@ website:
   page-footer:
     border: false
     left:
-      - text: "All posts"
-        href: blog/index.qmd
       - text: "LinkedIn"
         href: https://www.linkedin.com/in/umbertofasci/
       - text: "GitHub"
@@ -54,7 +54,7 @@ website:
       - text: "RSS"
         href: blog/index.xml
     center: |
-      &copy; 2026 [The Join](/index.qmd) by Umberto Fasci. Built with [Quarto](https://quarto.org)
+      &copy; 2026 [Umberto Fasci](/index.qmd). Built with [Quarto](https://quarto.org)
 
 format:
   html:
@@ -68,8 +68,8 @@ format:
     canonical-url: true
     include-in-header:
       text: |
-        <link rel="icon" href="/logo/the-join.ico" sizes="any">
-        <link rel="apple-touch-icon" href="/logo/the-join-touch-icon.png">
+        <link rel="icon" href="/logo/favicon.ico" sizes="any">
+        <link rel="apple-touch-icon" href="/logo/apple-touch-icon.png">
         <link rel="preload" href="/assets/fonts/geologica-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
         <script src="/assets/join.js" defer></script>
 

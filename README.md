@@ -1,6 +1,6 @@
 # umbertofasci.net
 
-The Join, built with [Quarto](https://quarto.org). Pushing to `main` publishes the site.
+My personal site and blog, built with [Quarto](https://quarto.org). Pushing to `main` publishes the site.
 
 Preview it with `quarto preview`.
 

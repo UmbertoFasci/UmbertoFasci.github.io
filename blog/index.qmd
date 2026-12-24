@@ -1,6 +1,6 @@
 ---
-pagetitle: "All posts"
-description: "Every post on The Join, newest first."
+pagetitle: "Blog"
+description: "Posts by Umberto Fasci on the practice of data work, newest first."
 listing:
   contents: "*/index.qmd"
   type: default
@@ -16,4 +16,4 @@ toc: false
 title-block-banner: false
 ---
 
-# All posts {.unnumbered .unlisted}
+# Blog {.unnumbered .unlisted}

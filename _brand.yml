@@ -1,14 +1,14 @@
-# The Join
+# Umberto Fasci
 
 meta:
-  name: The Join
+  name: Umberto Fasci
   link: https://umbertofasci.net
 
 logo:
   images:
-    icon: logo/the-join-icon.svg
-    logo-light: logo/the-join-logo-light.svg
-    logo-dark: logo/the-join-logo-dark.svg
+    icon: logo/uf-mark.svg
+    logo-light: logo/umberto-fasci-lockup.svg
+    logo-dark: logo/umberto-fasci-lockup-dark.svg
   small: icon
   medium:
     light: logo-light

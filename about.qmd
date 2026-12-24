@@ -1,6 +1,6 @@
 ---
 pagetitle: "About"
-description: "Who writes The Join, and what it covers."
+description: "Who I am, and what I write about here."
 page-layout: custom
 ---
 
@@ -14,7 +14,7 @@ page-layout: custom
 
 I'm Umberto Fasci, a data analyst in Austin, Texas. I came to data through biology, using machine learning for spatial ecology research. From there I moved into data science at a leather company, and now I work in workforce management, on capacity planning and operations research. I'm also the Data Lead at Open Austin, a civic tech nonprofit.
 
-The Join is where I explore data work in the open: how it gets done, what it can honestly tell you, and where AI fits in. Some posts will be case studies or tutorials, and others will be experiments I'm still figuring out. I'm learning as I go, so when I get something wrong, I'll leave it up where you can see it.
+This site is where I explore data work in the open: how it gets done, what it can honestly tell you, and where AI fits in. Some posts will be case studies or tutorials, and others will be experiments I'm still figuring out. I'm learning as I go, so when I get something wrong, I'll leave it up where you can see it.
 
 Views here are my own and don't represent my employer or Open Austin.
 :::
