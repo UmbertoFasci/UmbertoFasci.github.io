@@ -1,7 +1,17 @@
 # Defaults for every post in blog/
-title-block-banner: false
+author: Umberto Fasci
+title-block-banner: true
+template-partials:
+  - ../_partials/title-block.html
+grid:
+  sidebar-width: 300px
+  body-width: 830px
+  margin-width: 120px
+  gutter-width: 40px
 toc: true
-toc-location: right
+toc-location: left
+toc-title: "On this page"
 code-fold: show
 filters:
   - ../_filters/crosspost.lua
+  - ../_filters/post.lua

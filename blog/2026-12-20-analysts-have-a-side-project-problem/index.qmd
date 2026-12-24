@@ -1,0 +1,74 @@
+---
+title: "Analysts have a side project problem"
+description: "Data analysis rarely leaves you with something to tinker with. So I'm picking an unfinished project back up, a simulated swarm of bots collecting energy from a star, to see what the data it generates can honestly teach me."
+date: 2026-12-20
+image: cover.png
+image-alt: "A grid of black robots on an amber field, all looking at one white star with a dashed outline."
+categories: [data, simulation]
+---
+
+*The first post in a series about simulation, the data it leaves behind, and what that data can honestly tell you.*
+
+The last project I built (attempted) purely for myself was a simulated swarm of bots collecting energy from a star.
+
+This is called a Dyson Swarm, after the Dyson sphere: the idea of surrounding a star with enough hardware to capture its output energy. Each bot had to decide where to move based on its own position, the positions of the others, and how much energy it had left. Ideally it did this without crashing into anything. Nobody asked me for it. I wanted to see whether the rules I wrote would add up to a swarm that worked.
+
+::: {data-tj="flight"}
+:::
+
+Starting in 2023, when I first was motivated to look into this - I got caught up in, and admittedly stuck in attempting to figure out the physical constraints of the simulation environment. Having actual research to conduct and work through took priority at that time, so I dropped it. In early 2025, I moved a few steps forward in the logic design - but again, I got caught up with work. At this point I was a Data Scientist focused on Marketing data, and since then I have moved onto a Senior Data Analyst position in Workforce Management with a focus on capacity planning and operations research.
+
+Since professionally taking on more advanced analytics I’ve been trying to find another project like it, and I think I finally understand why that’s been hard.
+
+## Analysts have a side project problem
+
+Software developers seem to have it easier. They build a small tool, use it, break it, and add something to it the next weekend. There is always a thing sitting there to play with.
+
+Data analysis doesn’t leave you with a thing once the project is done. The usual advice is to find a dataset you care about and ask it questions. That works until you have your answers, and then the project is over. You could train a model instead, and plenty of people do. But I want the analysis and the building in the same project, each one giving me a reason to do more of the other. Essentially, bringing together analytical work (good for professional development - speaking for myself) and the tinkering from development.
+
+The swarm had plenty of building. For a long time I’d have told you it had no analysis in it at all.
+
+I was wrong about that. I wanted a swarm that worked, and I never wrote down what “worked” meant. Is it the total energy collected? The number of bots still running at the end? How often they collide? Those can disagree with each other. To choose between them I’d need to define the metrics, record the right events, store them somewhere sensible, and then go looking for why one set of rules beat another.
+
+That’s analysis. I just stopped before I got to it.
+
+## A simulation as a data source
+
+Most of us meet data late in its life. Somebody else decided what to record, how often, and what to throw away. We get the table and do our best.
+
+When you build a simulation, all of those decisions are yours:
+
+1. **Build** the world and the rules that run it.
+2. **Generate** data by letting it run.
+3. **Store** what happened, in a shape you can use later.
+4. **Analyze** it, find out what you forgot to record, and go back to step 1.
+
+Step 3 sounds like the boring one, and it may be where I learn the most. Say I run 1,000 robots for 10,000 time steps and save every robot at every step. That’s 10 million rows from one run, and I’ll want many runs. If I save only the totals, the files stay tiny, but I can never ask why robot 412 flew into robot 87. What you choose to store decides which questions you can ask later. That’s true of every data warehouse I’ve ever queried, but there I rarely got a vote.
+
+## “But you wrote the rules”
+
+Yes. That’s the best objection to this whole idea, so I’d like to deal with it now. If I wrote the rules, what could the results possibly teach me? For a start, I’m not choosing the results. I choose the rules, and the data comes from running them.
+
+As an example, here’s a much smaller world than the swarm. One person is working at a help desk. People arrive at random, and each one takes about 10 minutes to help, some shorter and some much longer. Those are all the rules.
+
+When that person is busy 80% of the time, the average wait is 40 minutes. Now send a few more people, about 19% more, so the desk is busy 95% of the time. The average wait becomes 190 minutes.
+
+Nobody typed “make the wait nearly five times longer” into the rules. It was in there anyway. This one is simple enough to solve with a formula, and people have known the answer for a long time. Add a second desk, a lunch break, and customers who give up and leave, and the formulas get harder while the simulation stays easy to write.
+
+So a simulation can show you what your assumptions lead to, including the parts you didn’t see coming. What it can’t do is tell you whether the assumptions were right. If real people don’t arrive the way mine do, my 190 minutes is a precise answer to the wrong question.
+
+I think that line is worth exploring, because real analysis has the same problem. Every forecast and every staffing plan is a set of assumptions that somebody ran forward. A simulation just makes it harder to forget that you’re the one who made them.
+
+## What happens next
+
+I’m picking the swarm back up, and I’m going to do it here, in public.
+
+It will be finished at some point, and that’s fine, because the swarm is only the first world. After it I’d like to build others. Each one will go around the same loop: build, generate, store, analyze. And each post will end with the same question:
+
+**What did the simulated data teach me, and would I believe it outside the simulation?**
+
+Some of the answers will be no. I’m learning a lot of this as I go, so I’ll get things wrong, and I’ll leave the wrong versions up where you can see them.
+
+The next post comes before any new code. I have to decide how I’d know that a swarm of robots around a star is working. Total energy collected is the obvious choice, and I already don’t trust it.
+
+What would you measure?

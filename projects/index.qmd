@@ -13,5 +13,3 @@ listing:
   fields: [image, title, description, categories]
 page-layout: full
 ---
-
-![](../images/hero-field.png){.page-banner fig-alt="" aria-hidden="true"}

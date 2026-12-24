@@ -4,6 +4,7 @@ subtitle: "[Optional one-line subtitle]"
 description: "[One or two sentences for the listing card and link previews.]"
 author: Umberto Fasci
 date: 2026-10-19
+draft: true   # template post: copy this folder to start a new one, then delete this line
 image: cover.png
 categories: [meta]
 # Fill these in after you cross-post; the links appear at the end of the post.

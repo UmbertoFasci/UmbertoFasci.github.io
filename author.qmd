@@ -1,0 +1,79 @@
+---
+pagetitle: "Umberto Fasci"
+description: "Data analyst in Austin, Texas. I work in workforce management by day and lead data at Open Austin, a civic tech nonprofit."
+page-layout: custom
+---
+
+```{=html}
+<section class="j-band">
+  <div class="j-wrap j-hero">
+    <div class="j-hero-text">
+      <img class="j-portrait" src="images/umberto-fasci.jpg" alt="Umberto Fasci" width="180" height="180">
+      <h1>Umberto Fasci</h1>
+      <p>Data analyst in Austin, Texas. I work in workforce management by day and lead data at Open Austin, a civic tech nonprofit. I write about simulation and the practice of data work.</p>
+      <span class="j-tag">From Austin, Texas</span>
+    </div>
+    <div class="j-side j-side-thinker" data-tj="thinker"></div>
+  </div>
+</section>
+
+<!-- WORK HISTORY, newest first. Dates are YYYY-MM; leave data-end empty for a current job.
+     The timeline and the durations are drawn from these dates. -->
+<section class="j-band wh">
+  <div class="j-wrap">
+    <h2>Work history</h2>
+    <ol>
+      <li data-start="2025-11" data-end=""><div class="wh-text">
+        <h3>Senior Data Analyst</h3><p>Workforce Management</p><p class="wh-org">Progressive Insurance Company</p><p class="wh-when">Nov 2025 – Present</p></div></li>
+      <li data-start="2023-08" data-end="2025-10"><div class="wh-text">
+        <h3>Data Scientist</h3><p>Growth &amp; Operations</p><p class="wh-org">Kirkpatrick Leather Company</p><p class="wh-when">Aug 2023 – Oct 2025</p></div></li>
+      <li data-start="2019-08" data-end="2023-05"><div class="wh-text">
+        <h3>Research Assistant</h3><p>Spatial Ecology Machine Learning</p><p class="wh-org">Texas A&amp;M International University</p><p class="wh-when">Aug 2019 – May 2023</p></div></li>
+    </ol>
+  </div>
+</section>
+```
+
+::::: {.j-band .j-split}
+:::: {.j-cell}
+### The day job
+
+My day-to-day work as a Senior Data Analyst involves developing a variety of data products, from telecom analytics to time-series forecasting. I also build python and SQL pipelines to automate data collection, cleaning, and analysis. My past work as a Data Scientist involved building predictive models for customer churn, and product recommendation. I have experience with a variety of data science and analytics tools, including Python, SQL, R, and PowerBI/Tableau.
+
+[Time-series forecasting]{.j-tag} [Predictive modeling]{.j-tag} [Pipeline automation]{.j-tag}
+::::
+
+:::: {.j-cell}
+### Civic data & mentoring
+
+As Data Lead at Open Austin, I run the Data Research Hub, where volunteer analysts take on questions from local community organizations and residents. I started as a data volunteer myself. Now I manage the projects and mentor the people working on them, and I’m responsible for the quality and direction of the analysis. I also teach: I lead hands-on workshops on working with city open data, and help to organize community-of-practice sessions for data professionals interested in civic tech.
+
+[Open data]{.j-tag} [Civic work]{.j-tag} [Mentoring]{.j-tag} [Project management]{.j-tag}
+::::
+
+:::: {.j-cell}
+### From paper to practice
+
+Between a promising paper and a working tool there’s a lot of unglamorous work: cleaning data, choosing baselines, and finding out what breaks. That’s the part I find most interesting, and the part that rarely gets written down. I find that sharing my work helps me learn faster, and helps others avoid the same mistakes. So I write about what I am learning, and I share the code I use to implement it. My goal is to make data science more accessible, and to help others build better tools for their work.
+::::
+
+:::: {.j-cell}
+### Notes from the workbench
+
+Most of what I publish here are rebuilds and explainers: modern forecasting, causal and machine learning methods, implemented end to end, with honest use cases. Additionally, I write about civic data work and open source research.
+::::
+:::::
+
+::: {.j-facts}
+Roles
+:   Senior Level Data Analyst and Scientist, Civic Data Volunteer, Mentor
+
+Areas of expertise
+:   Analytics, Forecasting, Data Science, Open Source Software, Civic Data, Mentoring
+
+Focus
+:   Business and civic data
+
+Contact
+:   [LinkedIn](https://www.linkedin.com/in/umbertofasci/), [GitHub](https://github.com/umbertofasci)
+:::

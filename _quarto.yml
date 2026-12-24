@@ -6,60 +6,72 @@ project:
     - CNAME
     - logo/
     - images/
+    - assets/
 
 lang: en
 
 website:
-  title: "Umberto Fasci"
-  description: "Data science and analytics, civic work, open source research."
+  title: "The Join"
+  description: "Case studies and tutorials on the practice of data work, in industry and civic settings, and where AI fits in."
   site-url: https://umbertofasci.net
-  favicon: logo/favicon.svg
+  favicon: logo/the-join-icon.svg
   open-graph:
-    image: logo/social-card-1200x630.png
+    image: logo/the-join-social-card.png
   twitter-card: true
+  back-to-top-navigation: true
   search:
-    location: sidebar
+    location: navbar
     type: overlay
 
-  # Same pattern as kapitan.net: logo and navigation in a docked left sidebar
-  # (on phones it folds into a menu button at the top)
-  sidebar:
-    style: docked
-    logo: logo/umberto-fasci-lockup.svg
-    logo-alt: "Umberto Fasci"
+  navbar:
+    logo:
+      light: logo/the-join-logo-light.svg
+      dark: logo/the-join-logo-dark.svg
+    logo-alt: "The Join, home"
     title: false
-    collapse-level: 1
-    tools:
-      - icon: linkedin
-        href: https://www.linkedin.com/in/umbertofasci/
-        text: "LinkedIn"
-      - icon: github
-        href: https://github.com/umbertofasci
-        text: "GitHub"
-      - icon: rss
-        href: blog/index.xml
-        text: "RSS feed"
-    contents:
+    left:
+      - text: "Home"
+        href: index.qmd
       - text: "Projects"
         href: projects/index.qmd
-      - text: "The Join"
-        href: blog/index.qmd
+      - text: "The Author"
+        href: author.qmd
+      - text: "About"
+        href: about.qmd
+    right:
+      - text: "RSS feed"
+        href: blog/index.xml
 
   page-footer:
-    left: |
-      &copy; 2026 Umberto Fasci
-    right: |
-      Built with [Quarto](https://quarto.org)
+    border: false
+    left:
+      - text: "All posts"
+        href: blog/index.qmd
+      - text: "LinkedIn"
+        href: https://www.linkedin.com/in/umbertofasci/
+      - text: "GitHub"
+        href: https://github.com/umbertofasci
+      - text: "RSS"
+        href: blog/index.xml
+    center: |
+      &copy; 2026 [The Join](/index.qmd) by Umberto Fasci. Built with [Quarto](https://quarto.org)
 
 format:
   html:
-    theme: [brand, custom.scss]
-    date-format: "MMM D, YYYY"
+    # The look of the site lives in styles/. Colors for each mode are in light.scss and dark.scss.
+    theme:
+      light: [brand, styles/light.scss, styles/join.scss]
+      dark: [brand, styles/dark.scss, styles/join.scss]
+    respect-user-color-scheme: true
+    date-format: "D MMM YYYY"
     toc: false
+    canonical-url: true
     include-in-header:
       text: |
-        <link rel="icon" href="/logo/favicon.ico" sizes="any">
-        <link rel="apple-touch-icon" href="/logo/apple-touch-icon.png">
+        <link rel="icon" href="/logo/the-join.ico" sizes="any">
+        <link rel="apple-touch-icon" href="/logo/the-join-touch-icon.png">
+        <link rel="preload" href="/assets/fonts/geologica-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+        <script src="/assets/join.js" defer></script>
 
 execute:
   freeze: auto                  # code runs once on your machine; CI reuses the saved results in _freeze/

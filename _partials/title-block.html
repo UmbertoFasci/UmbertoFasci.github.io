@@ -1,0 +1,21 @@
+$if(date)$
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+<div class="quarto-title-banner page-columns page-full">
+<div class="j-post-head">
+  <div class="j-post-meta">
+    <div class="j-card-top">
+      <span>$read-minutes$ min read</span>
+      $if(categories)$<span class="j-tags">$for(categories)$<a class="j-tag" href="../index.html#category=$categories$">$categories$</a>$endfor$</span>$endif$
+    </div>
+    <h1 class="title">$title$</h1>
+    $if(description)$<p class="j-lede">$description$</p>$endif$
+    <div class="j-byline">
+      <a href="../../author.html" tabindex="-1" aria-hidden="true"><img src="../../images/umberto-fasci.jpg" alt="" width="50" height="50"></a>
+      <div><a href="../../author.html">$for(by-author)$$by-author.name.literal$$sep$, $endfor$</a><br><span>Published $date$</span></div>
+    </div>
+  </div>
+  $if(image)$<img class="j-post-cover" src="$image$" alt="$if(image-alt)$$image-alt$$endif$">$endif$
+</div>
+</div>
+</header>
+$endif$

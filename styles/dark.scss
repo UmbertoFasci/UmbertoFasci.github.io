@@ -1,0 +1,27 @@
+/*-- scss:defaults --*/
+$body-bg: #0E1013;
+$body-color: #FAFAFA;
+$link-color: #FAFAFA;
+$border-color: #26292E;
+$code-bg: #1C1F24;
+$code-color: #FAFAFA;
+$code-block-bg: #16191D;
+$navbar-bg: #0E1013;
+$navbar-fg: #FAFAFA;
+$navbar-hl: #FAFAFA;
+$footer-bg: #0E1013;
+$footer-fg: #FAFAFA;
+
+/*-- scss:rules --*/
+:root {
+  --j-bg: #0E1013;
+  --j-ink: #FAFAFA;
+  --j-text: #D1D5DB;
+  --j-soft: #A1A1AA;
+  --j-line: #26292E;
+  --j-accent-text: #FFA71A;
+  --j-btn-bg: #FFFFFF;
+  --j-btn-fg: #0E1013;
+  --j-body: #FFFFFF;          // characters
+  --j-eye: #0E1013;
+}
