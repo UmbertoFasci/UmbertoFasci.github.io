@@ -1,85 +1,37 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Umberto Fasci",
+    "objectID": "blog/2026-12-20-analysts-have-a-side-project-problem/index.html",
+    "href": "blog/2026-12-20-analysts-have-a-side-project-problem/index.html",
+    "title": "Analysts have a side project problem",
     "section": "",
-    "text": "dataworking forall\n\n\nDATA SCIENCE  |  DATA ANALYTICS  |  CIVIC WORK\n\n\n\n\nFrom paper to practice\nBetween a promising paper and a working tool there’s a lot of unglamorous work: cleaning data, choosing baselines, and finding out what breaks. That’s the part I find most interesting, and the part that rarely gets written down. I find that sharing my work helps me learn faster, and helps others avoid the same mistakes. So I write about what I am learning, and I share the code I use to implement it. My goal is to make data science more accessible, and to help others build better tools for their work.\n\n\nNotes from the workbench\nMost of what I publish here are rebuilds and explainers: modern forecasting, causal and machine learning methods, implemented end to end, with honest use cases. Additionally, I write about civic data work and open source research.\n\n\n\n\n\n\nThe day job\nMy day-to-day work as a Senior Data Analyst involves developing a variety of data products, from telecom analytics to time-series forecasting. I also build python and SQL pipelines to automate data collection, cleaning, and analysis. My past work as a Data Scientist involved building predictive models for customer churn, and product recommendation. I have experience with a variety of data science and analytics tools, including Python, SQL, R, and PowerBI/Tableau.\n\nTime-series forecasting  |  Predictive modeling  |  Pipeline automation\n\n\n\n\n\n\n\n\n\n\n\n\n\nCivic data & mentoring\nAs Data Lead at Open Austin, I run the Data Research Hub, where volunteer analysts take on questions from local community organizations and residents. I started as a data volunteer myself. Now I manage the projects and mentor the people working on them, and I’m responsible for the quality and direction of the analysis. I also teach: I lead hands-on workshops on working with city open data, and help to organize community-of-practice sessions for data professionals interested in civic tech.\n\nOpen data  |  Civic work  |  Mentoring  |  Project management\n\n\n\n\n\nRoles\nSenior Level Data Analyst and Scientist, Civic Data Volunteer, Mentor\n\n\nAreas of expertise\nAnalytics, Forecasting, Data Science, Open Source Software, Civic Data, Mentoring\n\n\nFocus\nBusiness and civic data\n\n\nContact details\nLinkedIn: https://www.linkedin.com/in/umbertofasci/ GitHub: https://github.com/umbertofasci"
+    "text": "The first post in a series about simulation, the data it leaves behind, and what that data can honestly tell you.\nThe last project I built (attempted) purely for myself was a simulated swarm of bots collecting energy from a star.\nThis is called a Dyson Swarm, after the Dyson sphere: the idea of surrounding a star with enough hardware to capture its output energy. Each bot had to decide where to move based on its own position, the positions of the others, and how much energy it had left. Ideally it did this without crashing into anything. Nobody asked me for it. I wanted to see whether the rules I wrote would add up to a swarm that worked.\nStarting in 2023, when I first was motivated to look into this - I got caught up in, and admittedly stuck in attempting to figure out the physical constraints of the simulation environment. Having actual research to conduct and work through took priority at that time, so I dropped it. In early 2025, I moved a few steps forward in the logic design - but again, I got caught up with work. At this point I was a Data Scientist focused on Marketing data, and since then I have moved onto a Senior Data Analyst position in Workforce Management with a focus on capacity planning and operations research.\nSince professionally taking on more advanced analytics I’ve been trying to find another project like it, and I think I finally understand why that’s been hard."
   },
   {
-    "objectID": "projects/example-project/index.html",
-    "href": "projects/example-project/index.html",
-    "title": "[Project title]",
-    "section": "",
-    "text": "Code Live app"
+    "objectID": "blog/2026-12-20-analysts-have-a-side-project-problem/index.html#analysts-have-a-side-project-problem",
+    "href": "blog/2026-12-20-analysts-have-a-side-project-problem/index.html#analysts-have-a-side-project-problem",
+    "title": "Analysts have a side project problem",
+    "section": "Analysts have a side project problem",
+    "text": "Analysts have a side project problem\nSoftware developers seem to have it easier. They build a small tool, use it, break it, and add something to it the next weekend. There is always a thing sitting there to play with.\nData analysis doesn’t leave you with a thing once the project is done. The usual advice is to find a dataset you care about and ask it questions. That works until you have your answers, and then the project is over. You could train a model instead, and plenty of people do. But I want the analysis and the building in the same project, each one giving me a reason to do more of the other. Essentially, bringing together analytical work (good for professional development - speaking for myself) and the tinkering from development.\nThe swarm had plenty of building. For a long time I’d have told you it had no analysis in it at all.\nI was wrong about that. I wanted a swarm that worked, and I never wrote down what “worked” meant. Is it the total energy collected? The number of bots still running at the end? How often they collide? Those can disagree with each other. To choose between them I’d need to define the metrics, record the right events, store them somewhere sensible, and then go looking for why one set of rules beat another.\nThat’s analysis. I just stopped before I got to it."
   },
   {
-    "objectID": "projects/example-project/index.html#the-problem",
-    "href": "projects/example-project/index.html#the-problem",
-    "title": "[Project title]",
-    "section": "The problem",
-    "text": "The problem\n[What question were you answering, for whom, and why it mattered.]"
+    "objectID": "blog/2026-12-20-analysts-have-a-side-project-problem/index.html#a-simulation-as-a-data-source",
+    "href": "blog/2026-12-20-analysts-have-a-side-project-problem/index.html#a-simulation-as-a-data-source",
+    "title": "Analysts have a side project problem",
+    "section": "A simulation as a data source",
+    "text": "A simulation as a data source\nMost of us meet data late in its life. Somebody else decided what to record, how often, and what to throw away. We get the table and do our best.\nWhen you build a simulation, all of those decisions are yours:\n\nBuild the world and the rules that run it.\nGenerate data by letting it run.\nStore what happened, in a shape you can use later.\nAnalyze it, find out what you forgot to record, and go back to step 1.\n\nStep 3 sounds like the boring one, and it may be where I learn the most. Say I run 1,000 robots for 10,000 time steps and save every robot at every step. That’s 10 million rows from one run, and I’ll want many runs. If I save only the totals, the files stay tiny, but I can never ask why robot 412 flew into robot 87. What you choose to store decides which questions you can ask later. That’s true of every data warehouse I’ve ever queried, but there I rarely got a vote."
   },
   {
-    "objectID": "projects/example-project/index.html#approach",
-    "href": "projects/example-project/index.html#approach",
-    "title": "[Project title]",
-    "section": "Approach",
-    "text": "Approach\n[Data, methods and the key decisions. A chart or two goes well here.]"
+    "objectID": "blog/2026-12-20-analysts-have-a-side-project-problem/index.html#but-you-wrote-the-rules",
+    "href": "blog/2026-12-20-analysts-have-a-side-project-problem/index.html#but-you-wrote-the-rules",
+    "title": "Analysts have a side project problem",
+    "section": "“But you wrote the rules”",
+    "text": "“But you wrote the rules”\nYes. That’s the best objection to this whole idea, so I’d like to deal with it now. If I wrote the rules, what could the results possibly teach me? For a start, I’m not choosing the results. I choose the rules, and the data comes from running them.\nAs an example, here’s a much smaller world than the swarm. One person is working at a help desk. People arrive at random, and each one takes about 10 minutes to help, some shorter and some much longer. Those are all the rules.\nWhen that person is busy 80% of the time, the average wait is 40 minutes. Now send a few more people, about 19% more, so the desk is busy 95% of the time. The average wait becomes 190 minutes.\nNobody typed “make the wait nearly five times longer” into the rules. It was in there anyway. This one is simple enough to solve with a formula, and people have known the answer for a long time. Add a second desk, a lunch break, and customers who give up and leave, and the formulas get harder while the simulation stays easy to write.\nSo a simulation can show you what your assumptions lead to, including the parts you didn’t see coming. What it can’t do is tell you whether the assumptions were right. If real people don’t arrive the way mine do, my 190 minutes is a precise answer to the wrong question.\nI think that line is worth exploring, because real analysis has the same problem. Every forecast and every staffing plan is a set of assumptions that somebody ran forward. A simulation just makes it harder to forget that you’re the one who made them."
   },
   {
-    "objectID": "projects/example-project/index.html#results",
-    "href": "projects/example-project/index.html#results",
-    "title": "[Project title]",
-    "section": "Results",
-    "text": "Results\n[What changed because of this work. Use real outcomes only.]"
-  },
-  {
-    "objectID": "projects/example-project/index.html#try-it",
-    "href": "projects/example-project/index.html#try-it",
-    "title": "[Project title]",
-    "section": "Try it",
-    "text": "Try it\n\n\n[Embed a Streamlit app here with the streamlit shortcode once it’s deployed.]"
-  },
-  {
-    "objectID": "blog/2026-10-19-hello-world/index.html",
-    "href": "blog/2026-10-19-hello-world/index.html",
-    "title": "[Post title]",
-    "section": "",
-    "text": "[Opening paragraph. Long-form text is set in Mozilla Text at 18 px with a ~70-character line, so write in normal paragraphs and let the page do the work.]"
-  },
-  {
-    "objectID": "blog/2026-10-19-hello-world/index.html#a-section-heading",
-    "href": "blog/2026-10-19-hello-world/index.html#a-section-heading",
-    "title": "[Post title]",
-    "section": "A section heading",
-    "text": "A section heading\n[Body text. Inline code like df.resample(\"15min\") picks up the tinted code style.]\n# Code blocks use Fira Code. With `freeze: auto`, chunks you run locally\n# are saved in _freeze/ and GitHub Actions reuses the output.\nimport brand_charts\nbrand_charts.use()"
-  },
-  {
-    "objectID": "blog/2026-10-19-hello-world/index.html#embedding-an-app",
-    "href": "blog/2026-10-19-hello-world/index.html#embedding-an-app",
-    "title": "[Post title]",
-    "section": "Embedding an app",
-    "text": "Embedding an app\n\n[Remove the comment markers above once you have a deployed Streamlit app.]"
-  },
-  {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "The Join",
-    "section": "",
-    "text": "[Post title]\n\n\n[Optional one-line subtitle]\n\n\n\nmeta\n\n\n\n\n[One or two sentences for the listing card and link previews.]\n\n\n\n\n\n\nOct 19, 2026\n\n1 min\n\n\n\n\nNo matching items",
-    "crumbs": [
-      "The Join"
-    ]
-  },
-  {
-    "objectID": "projects/index.html",
-    "href": "projects/index.html",
-    "title": "Projects",
-    "section": "",
-    "text": "[Project title]\n\n\n\nforecasting\n\npython\n\n\n\n[One sentence on the problem and the result. Shows on the project card.]\n\n\n\n\n\nNo matching items",
-    "crumbs": [
-      "Projects"
-    ]
+    "objectID": "blog/2026-12-20-analysts-have-a-side-project-problem/index.html#what-happens-next",
+    "href": "blog/2026-12-20-analysts-have-a-side-project-problem/index.html#what-happens-next",
+    "title": "Analysts have a side project problem",
+    "section": "What happens next",
+    "text": "What happens next\nI’m picking the swarm back up, and I’m going to do it here, in public.\nIt will be finished at some point, and that’s fine, because the swarm is only the first world. After it I’d like to build others. Each one will go around the same loop: build, generate, store, analyze. And each post will end with the same question:\nWhat did the simulated data teach me, and would I believe it outside the simulation?\nSome of the answers will be no. I’m learning a lot of this as I go, so I’ll get things wrong, and I’ll leave the wrong versions up where you can see them.\nThe next post comes before any new code. I have to decide how I’d know that a swarm of robots around a star is working. Total energy collected is the obvious choice, and I already don’t trust it.\nWhat would you measure?\n\n\n\n  Share this post\n  LinkedIn\n  Facebook\n  X\n  Email\n  Copy"
   }
 ]

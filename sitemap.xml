@@ -2,22 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://umbertofasci.net/index.html</loc>
-    <lastmod>2026-11-12T17:18:12.873Z</lastmod>
+    <lastmod>2026-12-24T00:43:11.958Z</lastmod>
   </url>
   <url>
-    <loc>https://umbertofasci.net/projects/example-project/index.html</loc>
-    <lastmod>2026-11-12T17:18:12.875Z</lastmod>
-  </url>
-  <url>
-    <loc>https://umbertofasci.net/blog/2026-10-19-hello-world/index.html</loc>
-    <lastmod>2026-11-12T17:18:12.864Z</lastmod>
+    <loc>https://umbertofasci.net/about.html</loc>
+    <lastmod>2026-12-24T00:43:11.947Z</lastmod>
   </url>
   <url>
     <loc>https://umbertofasci.net/blog/index.html</loc>
-    <lastmod>2026-11-12T17:18:12.864Z</lastmod>
+    <lastmod>2026-12-24T00:43:11.949Z</lastmod>
   </url>
   <url>
-    <loc>https://umbertofasci.net/projects/index.html</loc>
-    <lastmod>2026-11-12T17:18:12.875Z</lastmod>
+    <loc>https://umbertofasci.net/blog/2026-12-20-analysts-have-a-side-project-problem/index.html</loc>
+    <lastmod>2026-12-24T00:43:11.949Z</lastmod>
+  </url>
+  <url>
+    <loc>https://umbertofasci.net/author.html</loc>
+    <lastmod>2026-12-24T00:43:11.948Z</lastmod>
   </url>
 </urlset>

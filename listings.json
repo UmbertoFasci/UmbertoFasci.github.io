@@ -1,14 +1,18 @@
 [
   {
-    "listing": "/blog/index.html",
+    "listing": "/projects/index.html",
+    "items": []
+  },
+  {
+    "listing": "/index.html",
     "items": [
-      "/blog/2026-10-19-hello-world/index.html"
+      "/blog/2026-12-20-analysts-have-a-side-project-problem/index.html"
     ]
   },
   {
-    "listing": "/projects/index.html",
+    "listing": "/blog/index.html",
     "items": [
-      "/projects/example-project/index.html"
+      "/blog/2026-12-20-analysts-have-a-side-project-problem/index.html"
     ]
   }
 ]
