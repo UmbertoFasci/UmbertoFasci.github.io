@@ -69,7 +69,7 @@ format:
     canonical-url: true
     include-in-header:
       text: |
-        <link rel="icon" href="/logo/favicon.ico" sizes="any">
+        <link rel="icon" href="/logo/favicon.ico" sizes="32x32">
         <link rel="apple-touch-icon" href="/logo/apple-touch-icon.png">
         <link rel="preload" href="/assets/fonts/geologica-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
         <script src="/assets/join.js" defer></script>
