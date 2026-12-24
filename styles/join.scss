@@ -277,3 +277,11 @@ div.quarto-post .listing-categories .listing-category, .quarto-grid-item .listin
 @media (max-width: 767.98px) {
   .quarto-listing-default div.quarto-post.image-left { display: flex; flex-direction: column; .thumbnail { order: 1; width: 100%; margin-bottom: 16px; } .metadata { order: 2; } .body { order: 3; } }
 }
+
+// Narrow screens: keep search, light/dark and menu together on the right
+@media (max-width: 991.98px) {
+  .navbar > .navbar-container { justify-content: flex-start; width: 100%; flex: 1 1 100%; }
+  .navbar .navbar-brand-container { margin-right: auto !important; }
+  .navbar #quarto-search, .navbar .quarto-navbar-tools, .navbar .navbar-toggler { flex: none; width: auto; margin-left: 12px !important; margin-right: 0 !important; }
+  .navbar #quarto-search { margin-left: auto !important; }
+}
