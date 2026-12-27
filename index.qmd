@@ -12,15 +12,17 @@ listing:
 ---
 
 ```{=html}
-<section class="j-band">
-  <div class="j-wrap j-hero">
-    <div class="j-hero-text">
-      <h1 class="j-name">Umberto Fasci</h1>
-      <p class="j-tagline">Where data meets the work</p>
-      <p>Case studies and tutorials on the practice of data work, in industry and civic settings, and where AI fits in.</p>
-      <span class="j-tag">Data science</span> <span class="j-tag">Data analytics</span> <span class="j-tag">Civic work</span>
+<section class="j-band j-poster-band">
+  <div class="j-poster-wrap">
+    <div class="j-poster">
+      <div class="j-poster-art">
+        <picture>
+          <source media="(max-width: 600px)" srcset="images/hero-phone-684.webp 684w, images/hero-phone-1026.webp 1026w" sizes="90vw">
+          <img src="images/hero-1248.webp" srcset="images/hero-1248.webp 1248w, images/hero-2496.webp 2496w" sizes="(max-width: 1440px) 91vw, 1312px" width="2496" height="1042" alt="Halftone portrait of Umberto Fasci in glasses, printed in black dots on amber" fetchpriority="high">
+        </picture>
+        <h1 class="j-poster-line">Where data<br>meets<br>the work</h1>
+      </div>
     </div>
-    <div class="j-side j-side-swarm" data-tj="swarm"></div>
   </div>
 </section>
 ```
